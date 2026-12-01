@@ -1,0 +1,15 @@
+{
+  "min_version_code": 1,
+  "latest_version_code": 1,
+  "force_update": false,
+  "update_title": "Update Required",
+  "update_message": "A new version of SlingStrider is available. Please update the game to continue playing.",
+  "store_url_amazon": "amzn://apps/android?p=com.fazigeming.slingstrider",
+  "web_url_amazon": "https://www.amazon.com/gp/mas/dl/android?p=com.fazigeming.slingstrider",
+  "store_url_xiaomi": "mimarket://details?id=com.fazigeming.slingstrider",
+  "web_url_xiaomi": "https://global.app.mi.com/details?id=com.fazigeming.slingstrider",
+  "store_url_google": "market://details?id=com.fazigeming.slingstrider",
+  "web_url_google": "https://play.google.com/store/apps/details?id=com.fazigeming.slingstrider",
+  "store_url_samsung": "samsungapps://ProductDetail/com.fazigeming.slingstrider",
+  "web_url_samsung": "https://galaxystore.samsung.com/detail/com.fazigeming.slingstrider"
+}
