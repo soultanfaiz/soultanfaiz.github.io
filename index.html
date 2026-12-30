@@ -1,38 +1,79 @@
-﻿<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Digler - Official Game Support & Privacy</title>
-    <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background-color: #121212; color: #f0f0f0; margin: 0; padding: 40px 20px; line-height: 1.6; }
-        .container { max-width: 720px; margin: 0 auto; background: #1e1e1e; padding: 32px; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.5); }
-        h1 { color: #4ade80; margin-top: 0; }
-        h2 { color: #60a5fa; margin-top: 28px; }
-        a { color: #38bdf8; text-decoration: none; }
-        a:hover { text-decoration: underline; }
-        .footer { margin-top: 40px; font-size: 0.85em; color: #888; border-top: 1px solid #333; padding-top: 16px; }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Digler Privacy Policy, Data Deletion &amp; Support | lepm1s</title>
+<meta name="description" content="How Digler uses game data, how to manage Play Games saves, and how to request deletion from lepm1s.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#16121f;color:#eeeaf6;font:1rem/1.62 system-ui,sans-serif}
+main,footer,nav{width:min(92%,740px);margin:auto}
+nav{display:flex;align-items:center;flex-wrap:wrap;gap:.45rem 1.25rem;padding:1.3rem 0;border-bottom:1px solid #504260}
+nav a{font-weight:650;text-decoration:none;padding:.35rem 0}
+nav strong{color:#ffdb65;letter-spacing:.12em;font:900 1.5rem monospace;margin-right:auto;text-shadow:0 3px #874832}
+a{color:#72ead1;text-underline-offset:.2em;overflow-wrap:anywhere}
+a:hover{text-decoration:underline}a:focus-visible{outline:3px solid #ffdb65;outline-offset:4px}
+h1,h2,h3{line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(2rem,5vw,2.85rem);letter-spacing:-.035em;margin:.5rem 0}
+h2{font-size:1.5rem;color:#ffdb65;margin-top:2rem}
+h3{font-size:1.13rem;margin-bottom:.25rem}
+p{margin:.55rem 0 1rem}
+li{margin:.5rem 0}ul,ol{padding-left:1.4rem}
+header{padding:2rem 0 .25rem}
+small,footer{color:#c6bdd7}
+aside,section{background:#251e32;padding:clamp(1rem,4vw,1.65rem);border:1px solid #514560;border-top:4px solid #ffdb65;margin:1rem 0 2rem}
+aside{border-top-color:#5fe2bb}aside p:last-child,section p:last-child{margin:0}
+section h2{margin-top:0}
+:target{scroll-margin-top:1rem}
+.cta{display:inline-block;background:#6af0c6;color:#1b1724;text-decoration:none;padding:.7rem 1.05rem;font-weight:750;box-shadow:0 4px #219074;margin:.3rem 0 .7rem}
+footer{padding:1.25rem 0 3rem;border-top:1px solid #504260}
+</style>
 </head>
 <body>
-    <div class="container">
-        <h1>Digler</h1>
-        <p>Welcome to the official support and developer page for <strong>Digler</strong>, developed by <strong>lepm1s</strong>.</p>
-        
-        <h2>About the Game</h2>
-        <p>Digler is an endless digging arcade adventure with real-time destructible terrain physics, dynamic hazards, and upgradable power-ups. Available on Android platforms.</p>
-
-        <h2>Support & Contact</h2>
-        <p>If you encounter bugs, require assistance, or have feedback, please reach out to us:</p>
-        <p>Email: <a href="mailto:soultanfaiz@gmail.com">soultanfaiz@gmail.com</a></p>
-
-        <h2>Privacy Policy</h2>
-        <p>Digler does not collect personal identifiers or sell private user data. The game utilizes standard third-party advertising SDKs (Google Mobile Ads / AdMob) to display non-personalized and personalized advertisements in accordance with Google's policies.</p>
-        <p>To verify our authorized digital ads inventory, view our <a href="/app-ads.txt">app-ads.txt</a>.</p>
-
-        <div class="footer">
-            &copy; 2026 Fazigeming (Soultan Faiz). All rights reserved.
-        </div>
-    </div>
-</body>
-</html>
+<nav aria-label="On this page"><strong>DIGLER</strong><a href="#privacy">Privacy policy</a><a href="#delete-data">Delete account &amp; data</a><a href="#support">Support</a></nav>
+<main>
+<header id="privacy"><small>lepm1s · Android · Updated 30 December 2026</small>
+<h1>Digler Privacy Policy</h1>
+<p>Digler is a digging arcade game by lepm1s. This policy covers the Android game (<code>com.fazigeming.digler</code>) and this support page. Features vary by version and store.</p>
+</header>
+<aside><strong>Playing as a guest?</strong>
+<p>Your guest progress stays on your device. Google services may still process data for platform authentication, connectivity, and advertising. On supported builds you choose whether to load a Google Play Games save and post scores.</p>
+<p><a href="#delete-data">Request deletion without opening the game</a></p></aside>
+<h2>Game progress and rankings</h2>
+<p>Digler stores your settings and guest progress locally. On supported Android devices, Google Play Games may authenticate your gamer profile automatically at launch. Digler uses the game-specific player ID to check which Play Games profile is active. Digler does not ask for your Google password.</p>
+<p>When you enable cloud play, Digler uses Google Play Games Saved Games to load and save your progress. Confirming the switch replaces your guest progress on this device. A first-time player with no cloud save starts from scratch. A saved session can reconnect on a later launch.</p>
+<ul>
+<li><strong>Saved progress</strong> includes depth, coins, gems, tickets, wheel counters and daily ad rewards, skills, skins, equipped items, and achievement progress.</li>
+<li><strong>Session information</strong> helps Digler resume the correct save, check for conflicting sessions on other devices and protect progress. Starting a new session can end an earlier one.</li>
+<li><strong>Rankings</strong> use your submitted depth and Play Games profile. Other players may see your gamer name, profile image, score and rank according to your Play Games settings. Guest runs are not submitted by Digler.</li>
+</ul>
+<p>Logging out of Digler starts a fresh guest game on this device. Unsaved progress can be lost. Your last cloud save and posted scores remain. Logging out of Digler does not sign you out of Google Play Games.</p>
+<h2>Ads and network services</h2>
+<p>Digler uses Google Mobile Ads (AdMob) for rewarded ads. The SDK can preload ads before you tap a reward button. Google and its advertising partners may collect and share IP addresses (which can indicate approximate location), device and account identifiers such as advertising ID and app set ID, app launches, taps, video views, crash logs and performance diagnostics. They use this information to deliver and measure ads, personalise ads where permitted, analyse performance and prevent fraud.</p>
+<p>Where applicable, Google presents privacy choices. If available in your version, use <strong>Settings → Ad choices</strong> to review them. You can also manage your advertising ID in Android settings. Read <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p>Digler checks connectivity with Google and fetches update information from GitHub. GitHub also hosts this page. These connections disclose technical request information such as IP address to the service receiving the request. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+<h2>Security and retention</h2>
+<p>Digler uses HTTPS for connectivity and version checks, Google services for cloud saves and rankings, and local integrity checks to detect invalid changes. No storage or transmission method is completely secure.</p>
+<p>Local settings and guest saves remain until replaced or cleared. A saved session is kept until you log out, the session is replaced or local data is cleared. Play Games saves and scores can persist across reinstalls until replaced or deleted through Google's controls. Google and its partners apply their own retention policies to their service records.</p>
+<section id="delete-data" aria-labelledby="delete-title">
+<h2 id="delete-title">Delete your Digler account and data</h2>
+<p>You can request deletion from lepm1s without installing Digler. You do not need to delete your Google Account.</p>
+<a class="cta" href="mailto:soultanfaiz@gmail.com?subject=Digler%20data%20deletion&amp;body=Please%20delete%20the%20following%20Digler%20data%3A%20">Request deletion by email</a>
+<p>Or email <a href="mailto:soultanfaiz@gmail.com">soultanfaiz@gmail.com</a> with the subject <strong>Digler data deletion</strong>. Specify all Digler data or the records you want removed, such as a support conversation. Include only the information needed to identify your request. Never send passwords, verification codes or identity documents.</p>
+<ol>
+<li><strong>Data held by lepm1s.</strong> We may ask for confirmation of ownership before deleting records we control. We use your email and message to handle the request. We remove related support records when the request is resolved, except for the minimum records needed to meet legal obligations or address fraud or disputes, for as long as that need lasts.</li>
+<li><strong>Cloud save and leaderboard data.</strong> Digler uses your existing Google Play Games profile. Log out of Digler on your devices first to avoid uploading progress again. Follow <a href="https://support.google.com/googleplay/answer/9130646?hl=en">Google's Play Games deletion instructions</a> and select Digler when deleting data for an individual game. Google controls those records. We can help you find the right controls but cannot delete your Google Account.</li>
+<li><strong>Local progress and settings.</strong> On Android, open Settings → Apps → Digler → Storage and clear app data. This can permanently erase unsaved progress on that device. Clearing local data alone does not delete cloud saves or scores.</li>
+</ol>
+<p>Deleting a save can remove earned items, balances and achievements permanently. For Google advertising data, use <a href="https://myaccount.google.com/data-and-privacy">Google's data and privacy controls</a>.</p>
+</section>
+<h2>Children and privacy</h2>
+<p>Digler is intended for players aged 13 and older. If you believe a child has provided personal information to lepm1s, please contact us so we can review and address it.</p>
+<h2 id="support">Support and privacy requests</h2>
+<p>For help, access, correction or deletion requests, contact lepm1s at <a href="mailto:soultanfaiz@gmail.com">soultanfaiz@gmail.com</a>. We use your email address and the information you provide to respond. We keep support correspondence while needed to resolve your issue, subject to the exceptions above.</p>
+<p>We will post updates to this policy here and change the date at the top.</p>
+</main>
+<footer>Digler · lepm1s &nbsp; <a href="/app-ads.txt">app-ads.txt</a> &nbsp; <a href="#privacy">Back to top</a></footer>
+</body></html>
